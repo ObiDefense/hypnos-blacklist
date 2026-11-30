@@ -15,7 +15,22 @@
       "issue": 16,
       "addedAt": 1796058260416,
       "updatedAt": 1796058260416
+    },
+    {
+      "uuid": "98be4a7c-8724-4149-9f9d-ca095bf998f8",
+      "name": "ObiDefence",
+      "reason": "Idk uses modules so badly can’t tell",
+      "tag": "blatant_cheater",
+      "evidence": [
+        "Bad opsec and overlay"
+      ],
+      "notes": "",
+      "addedBy": "skidpromaxxer",
+      "approvedBy": "ObiDefense",
+      "issue": 17,
+      "addedAt": 1796072231594,
+      "updatedAt": 1796072231594
     }
   ],
-  "updated": 1796058260416
+  "updated": 1796072231594
 }

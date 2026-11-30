@@ -48,9 +48,9 @@ body:
     id: evidence
     attributes:
       label: Evidence
-      description: Links to videos or screenshots, one per line.
+      description: Optional – links to videos or screenshots, or a note. One per line.
     validations:
-      required: true
+      required: false
   - type: textarea
     id: notes
     attributes:

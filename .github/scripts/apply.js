@@ -49,8 +49,6 @@ function clip(text, max) {
   return text.length > max ? text.slice(0, max) : text;
 }
 
-const LINK = /^https?:\/\/[^\s"<>]+$/i;
-
 /** The submission in an issue, or { error }. */
 function readSubmission(issue) {
   const form = parseForm(issue.body);
@@ -60,9 +58,9 @@ function readSubmission(issue) {
   const tag = TAGS[String(form.Tag || '').trim().toLowerCase()] || 'blatant_cheater';
   const reason = clip(form.Reason, 200);
   if (!reason) return { error: 'The reason is empty.' };
+  // evidence is optional: any text or links, or nothing
   const evidence = String(form.Evidence || '').split(/\r?\n/).map((l) => clip(l.replace(/^[-*•]\s*/, ''), 300))
     .filter(Boolean).slice(0, 10);
-  if (!evidence.some((e) => LINK.test(e))) return { error: 'The evidence needs at least one link (https://…) to a video or screenshot.' };
   return { name, uuid: readUuid(form), tag, reason, evidence, notes: clip(form.Notes, 500) };
 }
 

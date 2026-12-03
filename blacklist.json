@@ -17,6 +17,21 @@
       "updatedAt": 1796058260416
     },
     {
+      "uuid": "1f582578-dfc6-4306-8391-60b0868f885d",
+      "name": "Kulis_3",
+      "reason": "LegitScaff",
+      "tag": "blatant_cheater",
+      "evidence": [
+        "Hypnos AC: LegitScaff x1 (0.47 b/t, pitch 73) on 127.0.0.1:25564, 2026-12-03 18:42"
+      ],
+      "notes": "",
+      "addedBy": "ObiDefense",
+      "approvedBy": "ObiDefense",
+      "issue": 20,
+      "addedAt": 1796319807270,
+      "updatedAt": 1796319807270
+    },
+    {
       "uuid": "98be4a7c-8724-4149-9f9d-ca095bf998f8",
       "name": "ObiDefence",
       "reason": "Idk uses modules so badly can’t tell",
@@ -32,5 +47,5 @@
       "updatedAt": 1796072231594
     }
   ],
-  "updated": 1796072231594
+  "updated": 1796319807270
 }
